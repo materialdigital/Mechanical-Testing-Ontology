@@ -1171,6 +1171,42 @@ Option 2 (ontology advanced): make an equv. class axiom with some and only to ma
     
 
 
+    <!-- https://w3id.org/pmd/mech/MECH_0002050 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/mech/MECH_0002050">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000008"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0025006"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/mech/MECH_0002022"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">fatigue mean stress sensitivity</rdfs:label>
+        <skos:definition xml:lang="en">Fatigue mean stress sensitivity is a factor used to calculate fatigue alternating strength from fatigue strength at any loading ratio.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/mech/MECH_0002051 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/mech/MECH_0002051">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000008"/>
+        <rdfs:label xml:lang="en">roughness factor K_R_sigma</rdfs:label>
+        <skos:definition xml:lang="en">Roughness factor K_R_sigma is a factor used in the estimation of alternating strength based on FKM guideline. The factor considers the influence of roughness on the fatigue strength.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/mech/MECH_0002052 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/mech/MECH_0002052">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000008"/>
+        <rdfs:label xml:lang="en">surface treatment factor K_V</rdfs:label>
+        <skos:definition xml:lang="en">Surface treatment factor K_V is a factor used in the estimation of alternating strength based on FKM guideline. The factor considers the influence of a surface layer on the fatigue strength.</skos:definition>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/pmd/mech/MECH_0025001 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/mech/MECH_0025001"/>
